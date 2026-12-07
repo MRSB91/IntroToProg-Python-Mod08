@@ -1,0 +1,10 @@
+Lessons Learned — Module 08
+Mahmoud Bza | December 6, 2026
+
+Throughout this course, I learned that programming is not only about writing code. It is also about understanding a problem, breaking it into smaller steps, testing the result, and fixing mistakes. At the beginning, I was mostly focused on getting a program to run. As the assignments became more advanced, I started to see why clear structure and readable code are important.
+
+I practiced variables, conditional statements, loops, lists, dictionaries, and working with files. Then I learned how functions and classes can make programs easier to understand. In the last assignments, I used inheritance, properties, JSON files, and error handling. For the final project, separating the program into different modules helped me understand how the parts of a larger application work together.
+
+One important lesson was learning how to respond to errors. Sometimes a program does not work the first time, and the error message can be confusing. Instead of giving up, I learned to check the inputs, read the error carefully, and test one part at a time. Unit testing was especially useful because it let me check small pieces of the program without repeatedly using the full menu.
+
+I also learned that practice and patience matter. I still need to improve my problem-solving speed and confidence, but I understand more than I did before taking the class. I plan to continue practicing Python, data structures, and software development, and to use what I learned in future computer science courses and programming projects.
